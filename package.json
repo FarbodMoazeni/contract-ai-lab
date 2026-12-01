@@ -1,1 +1,14 @@
 
+{
+  "name": "contract-ai-lab",
+  "private": true,
+  "workspaces": [
+    "web",
+    "api",
+    "evals"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace=api run dev",
+    "deploy:api": "npm --workspace=api run deploy"
+  }
+}
