@@ -1,1 +1,4 @@
-
+npm init -y
+npm install hono pg
+npm install -D wrangler typescript @types/node @types/pg
+npx wrangler --version
